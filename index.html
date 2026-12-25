@@ -58,6 +58,17 @@
 #publications .pub-layout {container-type:inline-size;}
 @container (max-width: 920px) {#publications .pub-actions {flex-wrap:wrap;}}
 @media(max-width:900px){#publications .pub-layout{grid-template-columns:1fr;}#publications .pub-actions{flex-wrap:wrap;}}
+
+/* Skills and contact refinements */
+.skills-strip {background:#112b3a;color:#fff;padding:28px 0;}
+.skills-strip h2 {color:#bde5df;font-size:1.25rem;margin:0 0 14px;}
+.skill-tags,.contact-topics {display:flex;flex-wrap:wrap;gap:10px;}
+.skill-tags span {border:1px solid #52777e;border-radius:6px;padding:7px 13px;color:#fff;font-size:.95rem;}
+.contact-topics span {background:#dcece9;color:#112b3a;border:1px solid #c7ddda;border-radius:6px;padding:6px 10px;font-size:.9rem;}
+#contact .contact-actions {display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;}
+#contact .contact-actions .button {background:#006f70;color:#fff;border:1px solid #006f70;border-radius:7px;padding:10px 14px;}
+#contact .contact-actions .button:hover {background:#112b3a;border-color:#112b3a;}
+@media print {.site-header,.contact-actions,.pub-actions,.nav-toggle,footer,.skip {display:none!important;} body {color:#000;background:#fff;} .section {break-inside:auto;} }
 </style>
 </head>
 <body>
@@ -76,7 +87,7 @@
   <div class="container hero-layout">
     <div class="hero-copy">
       <p class="eyebrow"><span class="rule"></span>Ph.D. research scholar · IIT Roorkee</p>
-      <h1>Nishant<br>Kumar<span>.</span></h1>
+      <h1>Nishant<br>Kumar</h1>
       <h2>From material behaviour<br class="wide-only"> to structural performance.</h2>
       <p class="hero-intro">I investigate ultra-high-performance fibre-reinforced concrete (UHPFRC), connecting experimental mechanics, computational modelling and design-oriented constitutive relationships for advanced concrete structures.</p>
       <div class="actions"><a class="button primary" href="#publications">Explore publications</a><a class="button secondary" href="#research">Research interests</a></div>
@@ -92,12 +103,8 @@
     </figure>
   </div>
 </section>
-<section class="feature-strip" aria-label="Research at a glance">
-  <div class="container metrics">
-    <div><strong>336</strong><span>Specimens in constitutive study</span></div>
-    <div><strong>2</strong><span>Steel fibre aspect ratios studied</span></div>
-    <div><strong>2025–present</strong><span>Doctoral research at IIT Roorkee</span></div>
-  </div>
+<section class="feature-strip skills-strip" aria-label="Technical skills">
+  <div class="container"><h2>Technical skills</h2><div class="skill-tags"><span>UHPFRC</span><span>Abaqus</span><span>ETABS</span><span>SAP2000</span><span>STAAD.Pro</span><span>AutoCAD</span><span>Python</span><span>MATLAB</span><span>Structural Design</span></div></div>
 </section>
 
 <section id="about" class="section">
@@ -202,8 +209,8 @@
 
 <section id="contact" class="section contact">
   <div class="container contact-grid">
-    <div><p class="eyebrow">Contact</p><h2>Let's discuss concrete mechanics.</h2><p>Open to academic collaboration, research discussions and knowledge exchange in advanced concrete materials, fracture and structural engineering.</p></div>
-    <div class="contact-info"><h3>Nishant Kumar</h3><p>Ph.D. Research Scholar<br>Department of Civil Engineering<br>Indian Institute of Technology Roorkee<br>Roorkee, Uttarakhand 247667, India</p><a class="email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nishant_k1@ce.iitr.ac.in" target="_blank" rel="noopener noreferrer">nishant_k1@ce.iitr.ac.in</a><div class="contact-actions"><a class="button primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nishant_k1@ce.iitr.ac.in" target="_blank" rel="noopener noreferrer">Send email</a><button class="button secondary" id="copy-email" type="button">Copy email</button><button class="button secondary" id="print-profile" type="button">Print profile</button></div><p class="copy-message" role="status" id="email-status"></p></div>
+    <div><p class="eyebrow">Contact</p><h2>Research &amp; collaboration</h2><p>Open to collaboration and knowledge exchange across advanced cementitious composites and structural engineering.</p><div class="contact-topics"><span>UHPFRC</span><span>Fracture Mechanics</span><span>Cyclic Loading</span><span>Inverse Analysis</span><span>Structural Design</span><span>Machine Learning</span><span>PINNs</span></div></div>
+    <div class="contact-info"><h3>Nishant Kumar</h3><p>Ph.D. Research Scholar<br>Department of Civil Engineering<br>Indian Institute of Technology Roorkee<br>Roorkee, Uttarakhand 247667, India</p><a class="email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nishant_k1@ce.iitr.ac.in" target="_blank" rel="noopener noreferrer">nishant_k1@ce.iitr.ac.in</a><div class="contact-actions"><a class="button primary" href="https://www.linkedin.com/in/nishant-kumar-902742356/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="button primary" href="https://orcid.org/0009-0005-6311-3242" target="_blank" rel="noopener noreferrer">ORCID</a><button class="button primary" id="copy-email" type="button">Copy email</button><button class="button primary" id="print-profile-direct" type="button" onclick="window.print()">Print profile</button></div><p class="copy-message" role="status" id="email-status"></p></div>
   </div>
 </section>
 </main>
