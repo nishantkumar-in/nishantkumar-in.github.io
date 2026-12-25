@@ -7,6 +7,42 @@
 <meta name="theme-color" content="#112b3a">
 <title>Nishant Kumar | UHPFRC &amp; Structural Engineering Research</title>
 <link rel="stylesheet" href="styles.css">
+<style>
+#publications .publication {display:block;}
+.pub-layout {display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:28px;align-items:start;}
+.pub-layout .pub-actions {display:flex;flex-wrap:wrap;gap:10px;}
+.pub-highlights {background:#f1f5f4;border-left:3px solid #006f70;padding:20px;}
+.pub-highlights h4,.pub-panel h4 {margin:0 0 12px;font-size:1.15rem;color:#112b3a;}
+.pub-highlights ul {padding-left:20px;margin:0;}
+.pub-highlights li {margin-bottom:10px;line-height:1.55;}
+.pub-panel {margin-top:24px;padding-top:20px;border-top:1px solid #d6dfdf;}
+.pub-panel[hidden] {display:none!important;}
+.pub-panel img {display:block;width:100%;height:auto;}
+.pub-actions button[aria-expanded="true"] {background:#006f70;color:white;}
+@media(max-width:760px){.pub-layout{grid-template-columns:1fr;}}
+
+#publications .publication {background:linear-gradient(125deg,#ffffff 35%,#edf5f4 100%);border:1px solid #cbdedc;border-top:4px solid #006f70;border-radius:14px;padding:clamp(18px,3vw,36px);box-shadow:0 5px 20px rgba(17,43,58,.06);}
+#publications .pub-layout {gap:24px;align-items:stretch;}
+#publications .pub-main h3 {font-size:clamp(1.35rem,2.1vw,2rem);line-height:1.3;color:#112b3a;}
+#publications .pub-meta {color:#006f70;letter-spacing:.05em;}
+#publications .authors {color:#425762;}
+#publications .authors strong {color:#112b3a;}
+#publications .pub-highlights {background:#e2efed;border:1px solid #c7ddda;border-left:4px solid #006f70;border-radius:10px;padding:20px;}
+#publications .pub-highlights h4 {color:#112b3a;}
+#publications .pub-highlights li {color:#263d47;font-size:.95rem;line-height:1.45;margin-bottom:8px;}
+#publications .pub-highlights li:last-child {margin-bottom:0;}
+#publications .pub-highlights li::marker {color:#006f70;}
+#publications .pub-actions .button {border-radius:7px;font-size:.9rem;padding:10px 14px;min-height:40px;}
+#publications .pub-actions .primary {background:#006f70;color:#fff;border:1px solid #006f70;}
+#publications .pub-actions .secondary {background:#006f70;color:#fff;border:1px solid #006f70;}
+#publications .pub-actions #apa-cite {background:#006f70;color:#fff;border-color:#006f70;}
+#publications .pub-actions [data-pub-panel="paper-graphical"] {background:#006f70;color:#fff;border-color:#006f70;}
+#publications .pub-actions #apa-cite:hover,#publications .pub-actions .primary:hover {background:#112b3a;border-color:#112b3a;}
+#publications .pub-actions [data-pub-panel="paper-graphical"]:hover,#publications .pub-actions [data-pub-panel="paper-graphical"][aria-expanded="true"] {background:#112b3a;border-color:#112b3a;}
+#publications .pub-actions .secondary:hover,#publications .pub-actions button[aria-expanded="true"] {background:#112b3a;color:#fff;border-color:#112b3a;}
+#publications .pub-panel {background:#fff;border:1px solid #cbdedc;border-radius:10px;padding:20px;}
+#publications .pub-panel p {color:#263d47;line-height:1.7;}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -75,7 +111,8 @@
 <section id="publications" class="section">
   <div class="container">
     <div class="section-heading row-heading"><div><p class="eyebrow">Research output</p><h2>Selected publication</h2></div><p>Peer-reviewed research connecting laboratory mechanics and UHPFRC design models.</p></div>
-    <article class="publication" style="display:block">
+    <article class="publication">
+<div class="pub-layout">
       <div class="pub-main">
         <p class="pub-meta">JOURNAL ARTICLE · 2027</p>
         <h3>Constitutive models for UHPFRC with different steel fibre aspect ratios based on coupled inverse analysis</h3>
@@ -94,12 +131,24 @@
             id="apa-cite">
         Copy citation
     </button>
+    <button type="button" class="button secondary" data-pub-panel="paper-abstract" aria-controls="paper-abstract" aria-expanded="false">Abstract</button>
+    <button type="button" class="button secondary" data-pub-panel="paper-graphical" aria-controls="paper-graphical" aria-expanded="false">Graphical Abstract</button>
 </div>
 
 <p class="copy-message"
    role="status"
    id="citation-status"></p>
       </div>
+      <aside class="pub-highlights"><h4>Research highlights</h4><ul>
+<li>336 specimens: 96 cubes, 96 cylinders and 144 prisms.</li>
+<li>Coupled inverse analysis of 4PBT and 3PBT.</li>
+<li>Energy-equivalent bilinear compression model.</li>
+<li>Simplified compression and tension design laws.</li>
+<li>Tensile classification using mean and characteristic strength ratios.</li>
+</ul></aside>
+</div>
+<section class="pub-panel" id="paper-abstract" hidden><h4>Abstract</h4><p>Established design laws and parameters for ultra-high-performance fibre-reinforced concrete (UHPFRC) under compression and tension strongly rely on the mix design and may not adequately represent materials developed under different regional conditions. This study develops compression and tensile design models through an extensive experimental study on indigenous mixes developed for bridge applications under Indian conditions. In view of the complexity of direct tensile testing, tensile design curves were derived through coupled inverse analysis of unnotched four-point bending (4PBT) and notched three-point bending (3PBT) results. The methodology combines a closed-form moment–curvature formulation with a nonlinear cracked-hinge model using a Python-based optimization algorithm. The experimental programme included 144 prisms with 2% by volume straight micro-steel fibres having aspect ratios (ARs) of 65 (<i>l</i><sub>f</sub> = 13&nbsp;mm, <i>d</i><sub>f</sub> = 0.2&nbsp;mm) and 100 (<i>l</i><sub>f</sub> = 20&nbsp;mm, <i>d</i><sub>f</sub> = 0.2&nbsp;mm), as well as 96 cubes and 96 cylinders for compressive characterization. The results demonstrate that AR-100 fibres yield a 32% increase in the three-point bending peak capacity, 40% increase in terminal strain, and superior strain-hardening ratio of 1.34 compared to AR-65 fibres. An energy-equivalent bilinear compression model and empirical relationships linking compressive and tensile properties were developed. Based on mean and characteristic tensile-strength ratios, mixtures were classified as Significant Strain Hardening (SSH), Limited Strain Hardening (LSH), or Strain Softening (SS). Among AR-100 batches, 58.3% were classified as SSH, whereas 75% of AR-65 batches were classified as LSH. The classification supports fibre-aspect-ratio selection based on tensile performance, and the derived relationships provide parameters for sectional analysis within the investigated mixture range.</p></section>
+<section class="pub-panel" id="paper-graphical" hidden><h4>Graphical Abstract</h4><a href="assets/graphical-abstract.webp" target="_blank" rel="noopener noreferrer"><img src="assets/graphical-abstract.webp" alt="Graphical abstract: from flexural tests to design models for UHPFRC" loading="lazy"></a></section>
     </article>
     <details class="details"><summary>Methodology and contribution</summary><div><p>The experimental programme comprised 96 cubes, 96 cylinders and 144 prisms reinforced with 2% steel fibres by volume, at aspect ratios 65 and 100. Unnotched 4PBT and notched 3PBT responses were used in a coupled inverse-analysis framework that integrates moment–curvature relationships with a nonlinear cracked-hinge model and Python-based optimisation.</p><p>The study also proposes an energy-equivalent compressive model, empirical material-property relationships, and tensile-performance classification based on mean and characteristic strength ratios.</p></div></details>
     <p class="publication-links">Full publication record: <a href="https://orcid.org/0009-0005-6311-3242" target="_blank" rel="noopener noreferrer">ORCID profile</a>.</p>
@@ -166,6 +215,19 @@
   }
   bindCopy('apa-cite', 'citation-status', citation, formatted);
   bindCopy('copy-email', 'email-status', 'nishant_k1@ce.iitr.ac.in');
+})();
+</script>
+<script>
+(() => {
+ const buttons = document.querySelectorAll('[data-pub-panel]');
+ buttons.forEach(button => button.addEventListener('click', () => {
+   const opening = button.getAttribute('aria-expanded') !== 'true';
+   buttons.forEach(b => {
+     const active = b === button && opening;
+     b.setAttribute('aria-expanded', String(active));
+     document.getElementById(b.dataset.pubPanel).hidden = !active;
+   });
+ }));
 })();
 </script>
 </body>
