@@ -70,12 +70,17 @@
 #contact .contact-actions .button:hover {background:#112b3a;border-color:#112b3a;}
 @media print {.site-header,.contact-actions,.pub-actions,.nav-toggle,footer,.skip {display:none!important;} body {color:#000;background:#fff;} .section {break-inside:auto;} }
 </style>
+<style>
+.hero .profiles { display:flex; align-items:center; flex-wrap:nowrap; gap:clamp(6px, 1vw, 16px); }
+.hero .profiles a { white-space:nowrap; }
+@media (max-width: 480px) { .hero .profiles { flex-wrap:wrap; } }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="container nav-wrap">
-    <a class="brand" href="#home" aria-label="Nishant Kumar home"><span class="monogram">NK</span><span>Nishant Kumar<small>Structural engineering research</small></span></a>
+    <a class="brand" href="#home" aria-label="Nishant Kumar home"><span class="monogram">NK</span><span>Nishant Kumar<small>Structural Engineer</small></span></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span aria-hidden="true">☰</span></button>
     <nav id="site-nav" aria-label="Main navigation">
       <a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#methods">Methods</a><a href="#journey">Journey</a><a class="nav-contact" href="#contact">Contact</a>
@@ -90,16 +95,17 @@
       <h1>Nishant<br>Kumar</h1>
       <h2>From material behaviour<br class="wide-only"> to structural performance.</h2>
       <p class="hero-intro">I investigate ultra-high-performance fibre-reinforced concrete (UHPFRC), connecting experimental mechanics, computational modelling and design-oriented constitutive relationships for advanced concrete structures.</p>
-      <div class="actions"><a class="button primary" href="#publications">Explore publications</a><a class="button secondary" href="#research">Research interests</a></div>
+      <div class="actions"><a class="button primary" href="#research">Research interests</a><a class="button primary" href="#publications">Explore publications</a></div>
       <div class="profiles">
         <a href="https://orcid.org/0009-0005-6311-3242" target="_blank" rel="noopener noreferrer">ORCID</a><span></span>
         <a href="https://www.linkedin.com/in/nishant-kumar-902742356/" target="_blank" rel="noopener noreferrer">LinkedIn</a><span></span>
-        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nishant_k1@ce.iitr.ac.in" target="_blank" rel="noopener noreferrer">Email</a>
+        <a href="https://scholar.google.com/citations?user=Dp_NLVUAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a><span></span>
+        <a href="https://www.researchgate.net/profile/Nishant-Kumar-224/research" target="_blank" rel="noopener noreferrer">ResearchGate</a>
       </div>
     </div>
     <figure class="portrait">
       <div class="portrait-frame"><img src="assets/portrait.webp" alt="Nishant Kumar, PhD research scholar at IIT Roorkee" width="998" height="1204"></div>
-      <figcaption><strong>Department of Civil Engineering</strong><span>Indian Institute of Technology Roorkee, India</span></figcaption>
+      <figcaption><strong>Department of Civil Engineering</strong><span>CRAFT-Lab (Concrete Resilience, Advanced Fracture &amp; Testing Lab)</span><span>Indian Institute of Technology Roorkee, India</span></figcaption>
     </figure>
   </div>
 </section>
@@ -173,8 +179,6 @@
 <section class="pub-panel" id="paper-abstract" hidden><h4>Abstract</h4><p>Established design laws and parameters for ultra-high-performance fibre-reinforced concrete (UHPFRC) under compression and tension strongly rely on the mix design and may not adequately represent materials developed under different regional conditions. This study develops compression and tensile design models through an extensive experimental study on indigenous mixes developed for bridge applications under Indian conditions. In view of the complexity of direct tensile testing, tensile design curves were derived through coupled inverse analysis of unnotched four-point bending (4PBT) and notched three-point bending (3PBT) results. The methodology combines a closed-form moment–curvature formulation with a nonlinear cracked-hinge model using a Python-based optimization algorithm. The experimental programme included 144 prisms with 2% by volume straight micro-steel fibres having aspect ratios (ARs) of 65 (<i>l</i><sub>f</sub> = 13&nbsp;mm, <i>d</i><sub>f</sub> = 0.2&nbsp;mm) and 100 (<i>l</i><sub>f</sub> = 20&nbsp;mm, <i>d</i><sub>f</sub> = 0.2&nbsp;mm), as well as 96 cubes and 96 cylinders for compressive characterization. The results demonstrate that AR-100 fibres yield a 32% increase in the three-point bending peak capacity, 40% increase in terminal strain, and superior strain-hardening ratio of 1.34 compared to AR-65 fibres. An energy-equivalent bilinear compression model and empirical relationships linking compressive and tensile properties were developed. Based on mean and characteristic tensile-strength ratios, mixtures were classified as Significant Strain Hardening (SSH), Limited Strain Hardening (LSH), or Strain Softening (SS). Among AR-100 batches, 58.3% were classified as SSH, whereas 75% of AR-65 batches were classified as LSH. The classification supports fibre-aspect-ratio selection based on tensile performance, and the derived relationships provide parameters for sectional analysis within the investigated mixture range.</p></section>
 <section class="pub-panel" id="paper-graphical" hidden><h4>Graphical Abstract</h4><a href="assets/graphical-abstract.png" target="_blank" rel="noopener noreferrer"><img src="assets/graphical-abstract.png" alt="Graphical abstract: from flexural tests to design models for UHPFRC" loading="lazy"></a></section>
     </article>
-    <details class="details"><summary>Methodology and contribution</summary><div><p>The experimental programme comprised 96 cubes, 96 cylinders and 144 prisms reinforced with 2% steel fibres by volume, at aspect ratios 65 and 100. Unnotched 4PBT and notched 3PBT responses were used in a coupled inverse-analysis framework that integrates moment–curvature relationships with a nonlinear cracked-hinge model and Python-based optimisation.</p><p>The study also proposes an energy-equivalent compressive model, empirical material-property relationships, and tensile-performance classification based on mean and characteristic strength ratios.</p></div></details>
-    <p class="publication-links">Full publication record: <a href="https://orcid.org/0009-0005-6311-3242" target="_blank" rel="noopener noreferrer">ORCID profile</a>.</p>
   </div>
 </section>
 
