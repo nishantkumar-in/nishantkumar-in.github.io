@@ -22,7 +22,7 @@
 @media(max-width:760px){.pub-layout{grid-template-columns:1fr;}}
 
 #publications .publication {background:#EAF4F2;border:1px solid #cbdedc;border-top:4px solid #006f70;border-radius:14px;padding:clamp(18px,3vw,36px);box-shadow:0 5px 20px rgba(17,43,58,.06);}
-#publications .pub-layout {gap:24px;align-items:stretch;}
+#publications .pub-layout {gap:24px;align-items:start;}
 #publications .pub-main h3 {font-size:clamp(1.35rem,2.1vw,2rem);line-height:1.3;color:#112b3a;}
 #publications .pub-meta {color:#006f70;letter-spacing:.05em;}
 #publications .authors {color:#425762;}
@@ -45,6 +45,19 @@
 #publications #paper-graphical a {display:block;background:#fff;border:1px solid #c7ddda;border-radius:8px;padding:clamp(6px,1.5vw,16px);}
 #publications #paper-graphical img {border-radius:4px;width:100%;height:auto;}
 #publications .pub-panel p {color:#263d47;line-height:1.7;}
+
+#publications .pub-highlights {align-self:start;height:auto;min-height:0;}
+
+/* Compact publication layout: preserve the five original highlights. */
+#publications .pub-layout {grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:start;gap:24px;}
+#publications .pub-main {padding:0;min-width:0;}
+#publications .pub-main h3 {font-size:clamp(1.25rem,1.8vw,1.8rem);margin:12px 0 16px;}
+#publications .pub-highlights {align-self:start;height:fit-content;min-height:0;max-height:none;box-sizing:border-box;}
+#publications .pub-actions {display:flex;flex-wrap:nowrap;gap:6px;align-items:center;}
+#publications .pub-actions .button {white-space:nowrap;flex:0 0 auto;font-size:clamp(.72rem,.85vw,.85rem);padding:9px 8px;min-height:38px;}
+#publications .pub-layout {container-type:inline-size;}
+@container (max-width: 920px) {#publications .pub-actions {flex-wrap:wrap;}}
+@media(max-width:900px){#publications .pub-layout{grid-template-columns:1fr;}#publications .pub-actions{flex-wrap:wrap;}}
 </style>
 </head>
 <body>
